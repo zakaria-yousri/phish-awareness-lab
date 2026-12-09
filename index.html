@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local, credential-free phishing awareness lesson with fictional examples.">
+  <title>Linkwise — Phishing Awareness Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">SECURITY AWARENESS · LOCAL DEMO</p><h1>Pause before<br><span>you click.</span></h1>
+      <p class="intro">A two-minute practice lab for spotting suspicious links. Every example is fictional. No passwords or personal data are collected.</p></header>
+    <section class="card" aria-labelledby="challenge-title">
+      <div class="card-top"><span>01 / 03</span><span class="badge">TRAINING EXAMPLE</span></div>
+      <h2 id="challenge-title">Where does this link really go?</h2>
+      <p class="message">Your shared document is ready. Sign in to review it today:</p>
+      <button id="link" class="fake-link" type="button" aria-label="Inspect fictional example link">https://drive.example-security.test/review</button>
+      <div class="actions"><button class="primary" data-answer="review">Inspect the URL</button><button class="quiet" data-answer="safe">Looks safe</button></div>
+      <p id="feedback" class="feedback" role="status" aria-live="polite">Tip: check the registered domain from right to left. Real examples should be verified through a trusted channel.</p>
+    </section>
+    <section class="signals"><h2>Quick checks</h2><ul><li>Read the domain carefully; look for extra words or misspellings.</li><li>Unexpected urgency is a reason to slow down.</li><li>Open the service from a known bookmark instead of an unexpected link.</li><li>Report suspicious messages through your organization's process.</li></ul></section>
+    <footer>Fictional domain reserved for this demo · No tracking · No credential form</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
