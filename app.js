@@ -11,7 +11,7 @@ const scenarios = [
       'Reply to the message and ask the sender to confirm the link',
     ],
     correct: 1,
-    explanation: 'Correct. Brand text inside a hostname does not prove who controls it. Verify through a route you already trust.',
+    explanation: 'Brand text inside a hostname does not prove who controls it. Verify through a route you already trust.',
   },
   {
     type: 'MFA RESET',
@@ -25,7 +25,7 @@ const scenarios = [
       'Open the link because the message uses the right product name',
     ],
     correct: 1,
-    explanation: 'Correct. Never share a one-time code. Visit the service through a known route and report unsolicited code requests.',
+    explanation: 'Never share a one-time code. Visit the service through a known route and report unsolicited code requests.',
   },
   {
     type: 'PAYROLL NOTICE',
@@ -39,7 +39,7 @@ const scenarios = [
       'Open the HR portal from your company bookmark or app and check there',
     ],
     correct: 2,
-    explanation: 'Correct. A plausible-looking link is not proof of trust. Check the notice through a known HR portal and follow your reporting process.',
+    explanation: 'A plausible-looking link is not proof of trust. Check the notice through a known HR portal and follow your reporting process.',
   },
 ];
 
@@ -94,7 +94,7 @@ function choose(index) {
     if (i === scenario.correct) button.classList.add('correct');
     else if (i === index) button.classList.add('incorrect');
   });
-  feedback.textContent = scenario.explanation;
+  feedback.textContent = `${correct ? 'Good choice.' : 'Not quite.'} ${scenario.explanation}`;
   feedback.classList.add(correct ? 'good' : 'review');
   nextButton.hidden = false;
 }
